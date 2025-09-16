@@ -1,0 +1,69 @@
+{
+  "app": {
+    "title": "Plantilla React",
+    "description": "Plantilla React Moderna con Capacitor"
+  },
+  "common": {
+    "loading": "Cargando...",
+    "error": "Error",
+    "success": "Éxito",
+    "cancel": "Cancelar",
+    "confirm": "Confirmar",
+    "save": "Guardar",
+    "delete": "Eliminar",
+    "edit": "Editar",
+    "add": "Agregar",
+    "close": "Cerrar",
+    "back": "Atrás",
+    "next": "Siguiente",
+    "previous": "Anterior",
+    "search": "Buscar",
+    "filter": "Filtrar",
+    "sort": "Ordenar",
+    "refresh": "Actualizar"
+  },
+  "navigation": {
+    "home": "Inicio",
+    "dashboard": "Panel",
+    "profile": "Perfil",
+    "settings": "Configuración",
+    "logout": "Cerrar sesión"
+  },
+  "auth": {
+    "login": "Iniciar sesión",
+    "logout": "Cerrar sesión",
+    "register": "Registrarse",
+    "email": "Correo electrónico",
+    "password": "Contraseña",
+    "confirmPassword": "Confirmar contraseña",
+    "forgotPassword": "¿Olvidaste tu contraseña?",
+    "rememberMe": "Recordarme",
+    "loginError": "Correo o contraseña inválidos",
+    "registerError": "Error en el registro",
+    "logoutConfirm": "¿Estás seguro de que quieres cerrar sesión?"
+  },
+  "home": {
+    "welcome": "Bienvenido a Plantilla React",
+    "subtitle": "Una plantilla de aplicación React moderna con todas las herramientas y bibliotecas esenciales",
+    "features": {
+      "title": "Características",
+      "vite": "⚡ Vite para desarrollo rápido",
+      "react": "⚛️ React 18 con TypeScript",
+      "mantine": "🎨 Componentes UI Mantine",
+      "capacitor": "📱 Capacitor para aplicaciones móviles",
+      "graphql": "🔗 GraphQL con Apollo Client",
+      "database": "💾 IndexedDB con Dexie",
+      "state": "📊 Zustand para gestión de estado",
+      "i18n": "🌍 Internacionalización lista",
+      "sentry": "🐛 Seguimiento de errores con Sentry"
+    }
+  },
+  "settings": {
+    "title": "Configuración",
+    "theme": "Tema",
+    "language": "Idioma",
+    "notifications": "Notificaciones",
+    "sound": "Efectos de sonido",
+    "autoSave": "Guardado automático"
+  }
+}

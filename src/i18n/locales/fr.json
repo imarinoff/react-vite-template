@@ -1,0 +1,69 @@
+{
+  "app": {
+    "title": "Modèle React",
+    "description": "Modèle React Moderne avec Capacitor"
+  },
+  "common": {
+    "loading": "Chargement...",
+    "error": "Erreur",
+    "success": "Succès",
+    "cancel": "Annuler",
+    "confirm": "Confirmer",
+    "save": "Enregistrer",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "add": "Ajouter",
+    "close": "Fermer",
+    "back": "Retour",
+    "next": "Suivant",
+    "previous": "Précédent",
+    "search": "Rechercher",
+    "filter": "Filtrer",
+    "sort": "Trier",
+    "refresh": "Actualiser"
+  },
+  "navigation": {
+    "home": "Accueil",
+    "dashboard": "Tableau de bord",
+    "profile": "Profil",
+    "settings": "Paramètres",
+    "logout": "Déconnexion"
+  },
+  "auth": {
+    "login": "Connexion",
+    "logout": "Déconnexion",
+    "register": "S'inscrire",
+    "email": "Email",
+    "password": "Mot de passe",
+    "confirmPassword": "Confirmer le mot de passe",
+    "forgotPassword": "Mot de passe oublié?",
+    "rememberMe": "Se souvenir de moi",
+    "loginError": "Email ou mot de passe invalide",
+    "registerError": "Échec de l'inscription",
+    "logoutConfirm": "Êtes-vous sûr de vouloir vous déconnecter?"
+  },
+  "home": {
+    "welcome": "Bienvenue dans le Modèle React",
+    "subtitle": "Un modèle d'application React moderne avec tous les outils et bibliothèques essentiels",
+    "features": {
+      "title": "Fonctionnalités",
+      "vite": "⚡ Vite pour un développement rapide",
+      "react": "⚛️ React 18 avec TypeScript",
+      "mantine": "🎨 Composants UI Mantine",
+      "capacitor": "📱 Capacitor pour les applications mobiles",
+      "graphql": "🔗 GraphQL avec Apollo Client",
+      "database": "💾 IndexedDB avec Dexie",
+      "state": "📊 Zustand pour la gestion d'état",
+      "i18n": "🌍 Internationalisation prête",
+      "sentry": "🐛 Suivi des erreurs avec Sentry"
+    }
+  },
+  "settings": {
+    "title": "Paramètres",
+    "theme": "Thème",
+    "language": "Langue",
+    "notifications": "Notifications",
+    "sound": "Effets sonores",
+    "autoSave": "Sauvegarde automatique"
+  }
+}

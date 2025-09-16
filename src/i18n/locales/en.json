@@ -1,0 +1,69 @@
+{
+  "app": {
+    "title": "React Template",
+    "description": "Modern React Template with Capacitor"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "add": "Add",
+    "close": "Close",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "search": "Search",
+    "filter": "Filter",
+    "sort": "Sort",
+    "refresh": "Refresh"
+  },
+  "navigation": {
+    "home": "Home",
+    "dashboard": "Dashboard",
+    "profile": "Profile",
+    "settings": "Settings",
+    "logout": "Logout"
+  },
+  "auth": {
+    "login": "Login",
+    "logout": "Logout",
+    "register": "Register",
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "forgotPassword": "Forgot Password?",
+    "rememberMe": "Remember me",
+    "loginError": "Invalid email or password",
+    "registerError": "Registration failed",
+    "logoutConfirm": "Are you sure you want to logout?"
+  },
+  "home": {
+    "welcome": "Welcome to React Template",
+    "subtitle": "A modern React application template with all the essential tools and libraries",
+    "features": {
+      "title": "Features",
+      "vite": "⚡ Vite for fast development",
+      "react": "⚛️ React 18 with TypeScript",
+      "mantine": "🎨 Mantine UI Components",
+      "capacitor": "📱 Capacitor for mobile apps",
+      "graphql": "🔗 GraphQL with Apollo Client",
+      "database": "💾 IndexedDB with Dexie",
+      "state": "📊 Zustand for state management",
+      "i18n": "🌍 Internationalization ready",
+      "sentry": "🐛 Error tracking with Sentry"
+    }
+  },
+  "settings": {
+    "title": "Settings",
+    "theme": "Theme",
+    "language": "Language",
+    "notifications": "Notifications",
+    "sound": "Sound Effects",
+    "autoSave": "Auto Save"
+  }
+}
